@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+*.ablx
+*.zip
+*.tgz
+.DS_Store
+.env
+.env.*
+!.env.example
+.pytest_cache/
+__pycache__/

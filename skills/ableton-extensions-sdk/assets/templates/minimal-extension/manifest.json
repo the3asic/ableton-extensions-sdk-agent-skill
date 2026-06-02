@@ -1,0 +1,7 @@
+{
+  "name": "Minimal Extension",
+  "author": "Your Name",
+  "entry": "dist/extension.js",
+  "version": "0.1.0",
+  "minimumApiVersion": "1.0.0"
+}

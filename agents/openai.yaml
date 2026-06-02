@@ -1,0 +1,4 @@
+name: ableton-extensions-sdk-agent-skill
+description: Agent skill for authoring Ableton Live Extensions SDK projects.
+skills:
+  - skills/ableton-extensions-sdk
